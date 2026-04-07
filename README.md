@@ -2,7 +2,6 @@
 <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Hi+I'm+Leonardo+Garnica+👋;++;"></a>
 </p>
 
-
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
 <br><br>
 <img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/hollor_knight3.gif" width="250px" align="right" />
@@ -67,19 +66,12 @@
 
 <br> 
 
-## <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width = 50px>  </picture> Github Stats
+## <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width = 50px>  </picture> Codeforces Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Leo-garnica&show_icons=true&theme=tokyonight" alt="Leonardo's GitHub Stats" />
-</p>
-  <p align="center">
-  <a href="https://github.com/Leo-garnica">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leo-garnica&layout=compact&theme=tokyonight" alt="Top Langs" />
+  <a href="https://codeforces.com/profile/LeoPowerPlay">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=LeoPowerPlay&theme=tokyonight" alt="Leonardo's Codeforces Stats" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.vercel.app/api/?user=Leo-garnica&theme=tokyonight" alt="mystreak" />
 </p>
 
 <details>
@@ -111,4 +103,3 @@
 [![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leo123leonardo907@gmail.com)
   
 </div>
-
