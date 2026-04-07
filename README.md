@@ -74,24 +74,21 @@
   </a>
 </p>
 
-<details>
+<details open>
   <summary><h3> :open_file_folder: My Repositories </h3></summary>
+  <br>
   
-  ----
-
-  <div>
-    <p align="center">
-      <a href="https://github.com/Leo-garnica/Leo-garnica">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Leo-garnica&repo=Leo-garnica&theme=tokyonight" alt="Repositorio 1" />
-      </a>
+  <p align="center">
+      <a href="https://github.com/Leo-garnica/MindTrade">
+        <img src="https://opengraph.githubassets.com/1/Leo-garnica/MindTrade" width="270" alt="Repo MindTrade" />
+      </a>&nbsp;
       <a href="https://github.com/Leo-garnica/Detector-Basura">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Leo-garnica&repo=Detector-Basura&theme=tokyonight" alt="Repositorio 2" />
-      </a>
+        <img src="https://opengraph.githubassets.com/1/Leo-garnica/Detector-Basura" width="270" alt="Repo Detector Basura" />
+      </a>&nbsp;
       <a href="https://github.com/Leo-garnica/Lenguage-C">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Leo-garnica&repo=Lenguage-C&theme=tokyonight" alt="Repositorio 3" />
+        <img src="https://opengraph.githubassets.com/1/Leo-garnica/Lenguage-C" width="270" alt="Repo Lenguaje C" />
       </a>
-    </p>
-  </div>
+  </p>
 </details>
 
 <h3 align="center">Connect with me:</h3>
