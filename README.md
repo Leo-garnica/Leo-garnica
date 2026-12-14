@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Hi+I'm+Leonardo+Garnica+👋;++;"></a>
+<img src="./assets/greeting.svg" width="500" alt="Hi I'm Leonardo Garnica" />
 </p>
 
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
@@ -75,21 +75,75 @@
 </p>
 
 <details open>
-  <summary><h3> :open_file_folder: My Repositories </h3></summary>
-  <br>
-  
-  <p align="center">
-      <a href="https://github.com/Leo-garnica/MindTrade">
-        <img src="https://opengraph.githubassets.com/1/Leo-garnica/MindTrade" width="270" alt="Repo MindTrade" />
-      </a>&nbsp;
-      <a href="https://github.com/Leo-garnica/Detector-Basura">
-        <img src="https://opengraph.githubassets.com/1/Leo-garnica/Detector-Basura" width="270" alt="Repo Detector Basura" />
-      </a>&nbsp;
-      <a href="https://github.com/Leo-garnica/Lenguage-C">
-        <img src="https://opengraph.githubassets.com/1/Leo-garnica/Lenguage-C" width="270" alt="Repo Lenguaje C" />
-      </a>
-  </p>
+<summary><h3>📂 My Repositories</h3></summary>
+<br>
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://project-kineta.vercel.app" target="_blank">
+<img src="./assets/kineta-preview.png" alt="Kineta deployed preview" width="100%" />
+</a>
+<br><br>
+<strong><a href="https://github.com/Leo-garnica/Kineta">👟 Kineta — 3D Sneaker Boutique</a></strong>
+<br>
+Interactive sneaker store with real-time 3D WebGL models, scroll choreography, and a 360° live studio.
+<br><br>
+<a href="https://project-kineta.vercel.app" target="_blank">
+<img src="https://img.shields.io/badge/Live_Demo-EF4444?style=for-the-badge&logo=vercel&logoColor=white" alt="Kineta Live Demo" height="26" />
+</a>
+<a href="https://github.com/Leo-garnica/Kineta" target="_blank">
+<img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Kineta Repository" height="26" />
+</a>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://umssy-app-deploy.vercel.app/" target="_blank">
+<img src="./assets/umssy-preview.png" alt="UMSSY deployed preview" width="100%" />
+</a>
+<br><br>
+<strong><a href="https://github.com/Leo-garnica/umssy-app-deploy">🎓 UMSSY — Employability &amp; Mentoring</a></strong>
+<br>
+University community platform connecting students with mentors, workshops, CV/NLP analysis, and job opportunities.
+<br><br>
+<a href="https://umssy-app-deploy.vercel.app/" target="_blank">
+<img src="https://img.shields.io/badge/Live_Demo-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="UMSSY Live Demo" height="26" />
+</a>
+<a href="https://github.com/Leo-garnica/umssy-app-deploy" target="_blank">
+<img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="UMSSY Repository" height="26" />
+</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://cadena-farmacias.vercel.app/" target="_blank">
+<img src="./assets/vitafarma-preview.png" alt="VitaFarma deployed preview" width="100%" />
+</a>
+<br><br>
+<strong><a href="https://github.com/Leo-garnica/Cadena-Farmacias">💊 VitaFarma — Online Pharmacy Chain</a></strong>
+<br>
+Full-stack pharmacy storefront and inventory system with real-time branch stock, pickup codes, and order tracking.
+<br><br>
+<a href="https://cadena-farmacias.vercel.app/" target="_blank">
+<img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="VitaFarma Live Demo" height="26" />
+</a>
+<a href="https://github.com/Leo-garnica/Cadena-Farmacias" target="_blank">
+<img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="VitaFarma Repository" height="26" />
+</a>
+</td>
+<td width="50%" valign="top" align="center">
+<img src="./assets/chas-preview.png" alt="CHAS AI Assistant preview" width="100%" />
+<br><br>
+<strong>🤖 CHAS — Asistente IA</strong>
+<br>
+Desktop AI voice assistant with customizable voice, task &amp; settings controls, and interactive orb interface.
+<br><br>
+<img src="https://img.shields.io/badge/Private_Repo-334155?style=for-the-badge&logo=github&logoColor=white" alt="Private Repository" height="26" />
+<img src="https://img.shields.io/badge/Desktop_App-7C3AED?style=for-the-badge" alt="Desktop App" height="26" />
+</td>
+</tr>
+</table>
 </details>
+
+<br>
 
 <h3 align="center">Connect with me:</h3>
 <div align="center">
