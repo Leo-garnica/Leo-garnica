@@ -104,7 +104,7 @@ Interactive sneaker store with real-time 3D WebGL models, scroll choreography, a
 <br>
 University community platform connecting students with mentors, workshops, CV/NLP analysis, and job opportunities.
 <br><br>
-<a href="https://umssy-app-deploy.vercel.app/" target="_blank">
+<a href="" target="_blank">
 <img src="https://img.shields.io/badge/Live_Demo-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="UMSSY Live Demo" height="26" />
 </a>
 <a href="https://github.com/Leo-garnica/umssy-app-deploy" target="_blank">
